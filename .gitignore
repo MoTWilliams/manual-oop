@@ -1,0 +1,28 @@
+# ---- Rust / Cargo ----
+# Ignore all build artifacts for every crate in the repo
+**/target/
+**/Cargo.lock.bak
+**/*.rs.bk
+
+# Cargo incremental/metadata caches sometimes left outside target (defensive)
+**/.fingerprint/
+**/.rustc_info_json/
+
+# Test/coverage outputs (if used)
+coverage/
+tarpaulin-report/
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.iml
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs / env ----
+*.log
+.env
+.env.*
